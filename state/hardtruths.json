@@ -123,9 +123,29 @@
             "facebook_reel": "122113536339541373",
             "instagram_reel": "17920907118261076"
           }
+        },
+        "HT-007": {
+          "theme": "forgiveness",
+          "rendered": "2026-11-29T15:05:43+00:00",
+          "seconds": 65.0,
+          "preview": "https://github.com/leverageonheroes/Daily-Video-/releases/download/hardtruths-preview/HT-007.mp4",
+          "youtube_id": "0P3wsGuS5S4",
+          "publish_at": "2026-11-29T19:00:00Z",
+          "meta": {
+            "facebook": [
+              "29310904151863592",
+              "1493347396194947"
+            ],
+            "instagram": [
+              "18353862769266077",
+              "18117452360164028"
+            ],
+            "facebook_reel": "122114595417541373",
+            "instagram_reel": "17980597805931537"
+          }
         }
       }
     }
   },
-  "updated": "2026-11-28T15:23:15+00:00"
+  "updated": "2026-11-29T15:14:42+00:00"
 }
