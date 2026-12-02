@@ -639,9 +639,15 @@
           "attempts": 3
         },
         "CH-025": {
-          "status": "scripted",
-          "history": [],
-          "attempts": 0
+          "status": "failed",
+          "history": [
+            {
+              "status": "failed",
+              "at": "2026-12-02T03:17:24+00:00",
+              "note": "fal-ai/nano-banana failed: User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+            }
+          ],
+          "attempts": 1
         },
         "CH-026": {
           "status": "scripted",
@@ -1213,9 +1219,15 @@
           "attempts": 3
         },
         "OIT-022": {
-          "status": "scripted",
-          "history": [],
-          "attempts": 0
+          "status": "failed",
+          "history": [
+            {
+              "status": "failed",
+              "at": "2026-12-02T03:16:23+00:00",
+              "note": "fal-ai/nano-banana failed: User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+            }
+          ],
+          "attempts": 1
         },
         "OIT-023": {
           "status": "scripted",
@@ -2997,5 +3009,5 @@
       "last_scripted": "CC-030"
     }
   },
-  "updated": "2026-12-01T07:45:20+00:00"
+  "updated": "2026-12-02T03:17:24+00:00"
 }
