@@ -696,9 +696,31 @@
           "title": "Fridge Hearts | Episodes 1-9 - Full Story (9 Episodes)",
           "youtube_id": "rultO2PJoII",
           "publish_at": "2026-11-16T01:02:59Z"
+        },
+        {
+          "kind": "monthly",
+          "file": "output/coldhearts/compilations/coldhearts_monthly_ep001-011/coldhearts_monthly_ep001-011.mp4",
+          "episodes": [
+            "CH-001",
+            "CH-002",
+            "CH-003",
+            "CH-004",
+            "CH-005",
+            "CH-006",
+            "CH-007",
+            "CH-008",
+            "CH-009",
+            "CH-011"
+          ],
+          "at": "2026-12-02T05:04:47+00:00",
+          "seconds": 700,
+          "title": "Fridge Hearts | Monthly Marathon (Ep 1-11) - Full Story (10 Episodes)",
+          "youtube_id": "o8rUY-yGeTU",
+          "publish_at": "2026-12-02T15:04:47Z"
         }
       ],
-      "last_compiled_weekly": 9
+      "last_compiled_weekly": 9,
+      "last_compiled": 11
     },
     "flat4b": {
       "episodes": {
@@ -1522,7 +1544,26 @@
           "history": [],
           "attempts": 0
         }
-      }
+      },
+      "compilations": [
+        {
+          "kind": "monthly",
+          "file": "output/flat4b/compilations/flat4b_monthly_ep001-008/flat4b_monthly_ep001-008.mp4",
+          "episodes": [
+            "OIT-001",
+            "OIT-002",
+            "OIT-003",
+            "OIT-006",
+            "OIT-008"
+          ],
+          "at": "2026-12-02T05:00:06+00:00",
+          "seconds": 320,
+          "title": "One In A Thousand | Monthly Marathon (Ep 1-8) - 5 True Survival Stories",
+          "youtube_id": "D3GHsDB4034",
+          "publish_at": "2026-12-02T15:00:06Z"
+        }
+      ],
+      "last_compiled": 8
     },
     "drizzlepudge": {
       "episodes": {
@@ -2583,7 +2624,30 @@
           "attempts": 0
         }
       },
-      "last_scripted": "ELD-030"
+      "last_scripted": "ELD-030",
+      "compilations": [
+        {
+          "kind": "monthly",
+          "file": "output/elders/compilations/elders_monthly_ep001-009/elders_monthly_ep001-009.mp4",
+          "episodes": [
+            "ELD-001",
+            "ELD-002",
+            "ELD-003",
+            "ELD-004",
+            "ELD-005",
+            "ELD-006",
+            "ELD-007",
+            "ELD-008",
+            "ELD-009"
+          ],
+          "at": "2026-12-02T05:08:18+00:00",
+          "seconds": 504,
+          "title": "Ask The Elders | Monthly Marathon (Ep 1-9) - 9 Life Lessons Back to Back",
+          "youtube_id": "14EcEcng7ag",
+          "publish_at": "2026-12-02T15:08:18Z"
+        }
+      ],
+      "last_compiled": 9
     },
     "cribcommittee": {
       "episodes": {
@@ -3006,8 +3070,30 @@
           "attempts": 0
         }
       },
-      "last_scripted": "CC-030"
+      "last_scripted": "CC-030",
+      "compilations": [
+        {
+          "kind": "monthly",
+          "file": "output/cribcommittee/compilations/cribcommittee_monthly_ep001-008/cribcommittee_monthly_ep001-008.mp4",
+          "episodes": [
+            "CC-001",
+            "CC-002",
+            "CC-003",
+            "CC-004",
+            "CC-005",
+            "CC-006",
+            "CC-007",
+            "CC-008"
+          ],
+          "at": "2026-12-02T05:11:21+00:00",
+          "seconds": 464,
+          "title": "The Crib Committee | Monthly Marathon (Ep 1-8) - 8 Meetings Back to Back",
+          "youtube_id": "JojqOUWpaug",
+          "publish_at": "2026-12-02T16:11:21Z"
+        }
+      ],
+      "last_compiled": 8
     }
   },
-  "updated": "2026-12-02T03:17:24+00:00"
+  "updated": "2026-12-02T05:11:25+00:00"
 }
