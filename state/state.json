@@ -681,9 +681,15 @@
           "attempts": 3
         },
         "CH-027": {
-          "status": "scripted",
-          "history": [],
-          "attempts": 0
+          "status": "failed",
+          "history": [
+            {
+              "status": "failed",
+              "at": "2026-12-04T15:04:59+00:00",
+              "note": "Client error '403 Forbidden' for url 'https://rest.fal.ai/storage/auth/token?storage_type=fal-cdn-v3'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+            }
+          ],
+          "attempts": 1
         },
         "CH-028": {
           "status": "scripted",
@@ -1309,9 +1315,15 @@
           "attempts": 3
         },
         "OIT-024": {
-          "status": "scripted",
-          "history": [],
-          "attempts": 0
+          "status": "failed",
+          "history": [
+            {
+              "status": "failed",
+              "at": "2026-12-04T15:04:58+00:00",
+              "note": "fal-ai/nano-banana failed: User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+            }
+          ],
+          "attempts": 1
         },
         "OIT-025": {
           "status": "scripted",
@@ -3147,5 +3159,5 @@
       "last_compiled": 8
     }
   },
-  "updated": "2026-12-03T18:51:14+00:00"
+  "updated": "2026-12-04T15:04:59+00:00"
 }
