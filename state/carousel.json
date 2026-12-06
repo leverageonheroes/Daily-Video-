@@ -1,7 +1,7 @@
 {
   "channels": {
     "cribcommittee": {
-      "next": 25,
+      "next": 26,
       "done": {
         "CRW-001": {
           "theme": "bedtime",
@@ -455,6 +455,25 @@
             "facebook_reel": "122118860877535249",
             "instagram_reel": "18031825502698997"
           }
+        },
+        "CRW-025": {
+          "theme": "consistency",
+          "rendered": "2026-12-06T14:25:31+00:00",
+          "seconds": 73.03,
+          "youtube_id": "Nnlf2aGOtJU",
+          "publish_at": "2026-12-07T14:30:00Z",
+          "meta": {
+            "facebook": [
+              "1482785547149435",
+              "3259555690911337"
+            ],
+            "instagram": [
+              "18274840348305290",
+              "18095118239243472"
+            ],
+            "facebook_reel": "122119186269535249",
+            "instagram_reel": "18085724978352608"
+          }
         }
       },
       "used_images": [
@@ -486,6 +505,7 @@
         "1f14314b4912",
         "1f7467f2c81e",
         "20dc59cabe82",
+        "22eb8c26b596",
         "22f9c6cf765c",
         "250958efa8f5",
         "2538f6aa299f",
@@ -509,6 +529,7 @@
         "354b8f55af42",
         "37731e1bbdf8",
         "396e32b0cc4b",
+        "3a424ea5fad9",
         "3b72b6b21d12",
         "3bf8df63163d",
         "3cbe22790d03",
@@ -543,11 +564,13 @@
         "660610782743",
         "678de2b4dfef",
         "686795c9e30b",
+        "6868e7e3f879",
         "68c697e906f4",
         "691428fbae8d",
         "6b774b2f0d6f",
         "6b79bf856a68",
         "6d1d2c456b69",
+        "6e1ef2f3c1f3",
         "6e4ed703bd27",
         "6e953835a5cf",
         "706a36adb006",
@@ -596,6 +619,7 @@
         "b51b604e0440",
         "b86d7b417c3c",
         "b89c8eb57a2b",
+        "b89d69de8558",
         "b8a76ad7f300",
         "b9a37603418f",
         "ba279bd7d49a",
@@ -622,8 +646,10 @@
         "d685a2e26010",
         "d6a04ff4b93c",
         "d74180be2cf7",
+        "d8c468fe8fd8",
         "d8e8de63d07e",
         "da6d4da2a929",
+        "dc39f39b04a5",
         "dcb6966018c0",
         "de8aa58779cd",
         "e083a7b7b24e",
@@ -635,6 +661,7 @@
         "f2b9725bf85a",
         "f30dbf000743",
         "f46168845a91",
+        "f5636458b948",
         "f571f02f9843",
         "f687be1ab88b",
         "fa6889d3956b",
@@ -645,7 +672,7 @@
       ]
     },
     "elders": {
-      "next": 24,
+      "next": 25,
       "done": {
         "ELC-001": {
           "theme": "money",
@@ -1079,6 +1106,24 @@
             "facebook_reel": "122116861611541373",
             "instagram_reel": "17912295756334459"
           }
+        },
+        "ELC-024": {
+          "theme": "hope",
+          "rendered": "2026-12-06T14:35:10+00:00",
+          "seconds": 73.03,
+          "youtube_id": "Mj-yO8lNT-g",
+          "publish_at": "2026-12-07T13:30:00Z",
+          "meta": {
+            "facebook": [
+              "1696739298469980",
+              "3134029443608755"
+            ],
+            "facebook_reel": "122117208993541373",
+            "instagram_reel": "18031079351946875",
+            "errors": [
+              "instagram: POST https://rupload.facebook.com/ig-api-upload/v23.0/18096420617398291 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+            ]
+          }
         }
       },
       "used_images": [
@@ -1090,9 +1135,11 @@
         "02b865629c33",
         "04aae38614e7",
         "05f15fee72e5",
+        "075dc94ca073",
         "0814fc507178",
         "087ab38e40e7",
         "08fea9d339ae",
+        "0c0e1af69dc0",
         "0f1cb144d122",
         "0fdccf4da02b",
         "11aef5e98f58",
@@ -1113,13 +1160,16 @@
         "2bd6265848ea",
         "2d60f4aee540",
         "2e90211ba27d",
+        "304ab16bf93d",
         "32783f191dad",
         "34d23771a7b8",
         "37301dc6c4ff",
         "3caf21928a0c",
         "413b98f2dde4",
         "4250de18809a",
+        "428f90c64004",
         "4332a91319a3",
+        "476288d0a571",
         "481e26c0726d",
         "48ca49cd5c0d",
         "48d5a974a9fb",
@@ -1153,6 +1203,7 @@
         "7898e7ce66cb",
         "796dbb2480ea",
         "79e718b276e9",
+        "7ad477834af0",
         "7b393d7f15fc",
         "7c07a57832c6",
         "7d7d94da70c6",
@@ -1160,6 +1211,7 @@
         "7e3e763a0517",
         "7f2c38ce97db",
         "7f721baad61c",
+        "813cab5b9d4d",
         "819a66ca398a",
         "84f393662157",
         "850a82770cc5",
@@ -1175,6 +1227,7 @@
         "922ddeec7c5b",
         "9626bbf94999",
         "9674b8f25d09",
+        "98ceb4dfe6e5",
         "9ad541f49385",
         "9aeb3863543a",
         "9b69806e2cbc",
@@ -1269,5 +1322,5 @@
       ]
     }
   },
-  "updated": "2026-12-05T14:34:46+00:00"
+  "updated": "2026-12-06T14:42:32+00:00"
 }
