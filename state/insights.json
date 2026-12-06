@@ -3,15 +3,15 @@
   "flat4b": {
    "theme_score": {},
    "formats": {
+    "other": {
+     "videos": 5,
+     "median_views": 1.0,
+     "total_views": 17
+    },
     "main": {
      "videos": 5,
      "median_views": 2,
-     "total_views": 317
-    },
-    "other": {
-     "videos": 4,
-     "median_views": 4.0,
-     "total_views": 17
+     "total_views": 320
     }
    },
    "top": [
@@ -20,12 +20,12 @@
      "title": "This octopus mother starves herself for her babies #shorts",
      "privacy": "public",
      "published": "2026-11-10T10:46:06Z",
-     "views": 312,
+     "views": 315,
      "likes": 5,
      "comments": 2,
      "format": "main",
      "theme": "octopus",
-     "age_days": 19.3
+     "age_days": 26.3
     },
     {
      "id": "Aac50fMjN6M",
@@ -37,7 +37,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 23.0
+     "age_days": 30.0
     },
     {
      "id": "uK25FZ7SUL4",
@@ -49,7 +49,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 21.7
+     "age_days": 28.8
     },
     {
      "id": "xcZ8GW5q41I",
@@ -61,7 +61,7 @@
      "comments": 0,
      "format": "main",
      "theme": "elephant",
-     "age_days": 14.6
+     "age_days": 21.6
     },
     {
      "id": "saSp1FWB5YM",
@@ -73,7 +73,7 @@
      "comments": 0,
      "format": "main",
      "theme": "turtle",
-     "age_days": 19.6
+     "age_days": 26.6
     },
     {
      "id": "26oyNKlHISc",
@@ -85,7 +85,19 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 20.7
+     "age_days": 27.7
+    },
+    {
+     "id": "D3GHsDB4034",
+     "title": "One In A Thousand | Monthly Marathon (Ep 1-8) - 5 True Survival Stories",
+     "privacy": "public",
+     "published": "2026-12-02T15:00:22Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "format": "other",
+     "theme": "",
+     "age_days": 4.1
     },
     {
      "id": "PegMSSwzHV4",
@@ -97,7 +109,7 @@
      "comments": 0,
      "format": "main",
      "theme": "tern",
-     "age_days": 12.2
+     "age_days": 19.3
     },
     {
      "id": "_UuRvpEtk6Y",
@@ -109,7 +121,7 @@
      "comments": 0,
      "format": "main",
      "theme": "penguin",
-     "age_days": 17.5
+     "age_days": 24.5
     },
     {
      "id": "LWulw_grRF8",
@@ -121,25 +133,37 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 22.7
+     "age_days": 29.7
     }
    ]
   },
   "coldhearts": {
    "theme_score": {},
    "formats": {
+    "other": {
+     "videos": 2,
+     "median_views": 1.0,
+     "total_views": 0
+    },
     "main": {
      "videos": 10,
      "median_views": 2.0,
-     "total_views": 32
-    },
-    "other": {
-     "videos": 1,
-     "median_views": 1.0,
-     "total_views": 0
+     "total_views": 37
     }
    },
    "top": [
+    {
+     "id": "pjsQUEv2neY",
+     "title": "Exiled to the freezer ❄️👑 #shorts",
+     "privacy": "public",
+     "published": "2026-11-14T00:51:39Z",
+     "views": 13,
+     "likes": 0,
+     "comments": 0,
+     "format": "main",
+     "theme": "",
+     "age_days": 22.7
+    },
     {
      "id": "N_UlnW0RHcQ",
      "title": "She made a deal with the Duchess 💛 #shorts",
@@ -150,19 +174,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 21.7
-    },
-    {
-     "id": "pjsQUEv2neY",
-     "title": "Exiled to the freezer ❄️👑 #shorts",
-     "privacy": "public",
-     "published": "2026-11-14T00:51:39Z",
-     "views": 8,
-     "likes": 0,
-     "comments": 0,
-     "format": "main",
-     "theme": "",
-     "age_days": 15.7
+     "age_days": 28.8
     },
     {
      "id": "ioIqCCWlgW8",
@@ -174,7 +186,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 23.0
+     "age_days": 30.0
     },
     {
      "id": "B4pQq2Ty5u4",
@@ -186,7 +198,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 17.5
+     "age_days": 24.5
     },
     {
      "id": "S0Phdec-xEU",
@@ -198,7 +210,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 19.6
+     "age_days": 26.6
     },
     {
      "id": "1Y2zTqG7DoM",
@@ -210,7 +222,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 20.7
+     "age_days": 27.7
     },
     {
      "id": "T2sBTfHIN4c",
@@ -222,7 +234,19 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 22.7
+     "age_days": 29.7
+    },
+    {
+     "id": "o8rUY-yGeTU",
+     "title": "Fridge Hearts | Monthly Marathon (Ep 1-11) - Full Story (10 Episodes)",
+     "privacy": "public",
+     "published": "2026-12-02T15:04:48Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "format": "other",
+     "theme": "",
+     "age_days": 4.1
     },
     {
      "id": "3dDcuTYqyco",
@@ -234,7 +258,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 12.2
+     "age_days": 19.2
     },
     {
      "id": "rultO2PJoII",
@@ -246,34 +270,22 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 13.7
-    },
-    {
-     "id": "IG8J2NRCzaA",
-     "title": "He trained all day to be picked... 🥦❄️ #shorts",
-     "privacy": "public",
-     "published": "2026-11-13T01:33:47Z",
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
-     "format": "main",
-     "theme": "",
-     "age_days": 16.7
+     "age_days": 20.7
     }
    ]
   },
   "drizzlepudge": {
    "theme_score": {},
    "formats": {
-    "main": {
-     "videos": 2,
-     "median_views": 1.0,
-     "total_views": 1
-    },
     "other": {
      "videos": 7,
      "median_views": 1.0,
      "total_views": 7
+    },
+    "main": {
+     "videos": 2,
+     "median_views": 1.0,
+     "total_views": 1
     }
    },
    "top": [
@@ -287,7 +299,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 23.0
+     "age_days": 30.0
     },
     {
      "id": "FhwWnDWOVhE",
@@ -299,7 +311,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 20.7
+     "age_days": 27.7
     },
     {
      "id": "IXFEmnn0xmw",
@@ -311,7 +323,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 11.3
+     "age_days": 18.3
     },
     {
      "id": "4F80DUqYD88",
@@ -323,7 +335,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 21.7
+     "age_days": 28.8
     },
     {
      "id": "wBSPJk8VJRo",
@@ -335,7 +347,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 22.7
+     "age_days": 29.7
     },
     {
      "id": "ysFanN7nFb0",
@@ -347,7 +359,7 @@
      "comments": 0,
      "format": "main",
      "theme": "",
-     "age_days": 14.5
+     "age_days": 21.5
     },
     {
      "id": "qMAZmsaZ9wI",
@@ -359,7 +371,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 17.5
+     "age_days": 24.5
     },
     {
      "id": "GqIea3HO7Xc",
@@ -371,7 +383,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 19.3
+     "age_days": 26.3
     },
     {
      "id": "hKfeMUedJsg",
@@ -383,34 +395,34 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 19.6
+     "age_days": 26.6
     }
    ]
   },
   "elders": {
    "theme_score": {
-    "friendship": 1.06,
-    "health": 1.66,
-    "regret": 4.56,
-    "work": 2.54,
-    "love": 0.98,
-    "money": 13.39
+    "friendship": 1.2,
+    "health": 1.78,
+    "regret": 4.62,
+    "work": 2.83,
+    "love": 1.07,
+    "money": 13.45
    },
    "formats": {
-    "carousel": {
-     "videos": 15,
-     "median_views": 13,
-     "total_views": 351
+    "other": {
+     "videos": 9,
+     "median_views": 31,
+     "total_views": 443
     },
     "main": {
      "videos": 9,
      "median_views": 16,
-     "total_views": 799
+     "total_views": 810
     },
-    "other": {
-     "videos": 7,
-     "median_views": 29,
-     "total_views": 327
+    "carousel": {
+     "videos": 22,
+     "median_views": 13.0,
+     "total_views": 443
     }
    },
    "top": [
@@ -424,31 +436,43 @@
      "comments": 0,
      "format": "main",
      "theme": "money",
-     "age_days": 21.8
+     "age_days": 28.9
     },
     {
      "id": "i8Zu_M0y5FI",
      "title": "Hard Truths About Life At 25 From A 74-Year-Old #shorts",
      "privacy": "public",
      "published": "2026-11-13T19:00:05Z",
-     "views": 137,
-     "likes": 5,
+     "views": 148,
+     "likes": 6,
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 15.9
+     "age_days": 22.9
     },
     {
      "id": "mB0K6PZgPFE",
      "title": "Words of Wisdom on Regret | The Elders Council #shorts",
      "privacy": "public",
      "published": "2026-11-14T13:30:29Z",
-     "views": 126,
+     "views": 128,
      "likes": 0,
      "comments": 0,
      "format": "carousel",
      "theme": "regret",
-     "age_days": 15.2
+     "age_days": 22.2
+    },
+    {
+     "id": "0P3wsGuS5S4",
+     "title": "Hard Truths About Forgiveness From A 90-Year-Old #shorts",
+     "privacy": "public",
+     "published": "2026-11-29T19:00:02Z",
+     "views": 97,
+     "likes": 3,
+     "comments": 0,
+     "format": "other",
+     "theme": "",
+     "age_days": 6.9
     },
     {
      "id": "hYGGmC66JmY",
@@ -460,7 +484,7 @@
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 12.9
+     "age_days": 19.9
     },
     {
      "id": "pf8CWDp2UxU",
@@ -472,87 +496,92 @@
      "comments": 0,
      "format": "main",
      "theme": "regret",
-     "age_days": 12.7
+     "age_days": 19.7
     },
     {
      "id": "kkRhC3OErXA",
      "title": "Friendship lessons from the very old #shorts",
      "privacy": "public",
      "published": "2026-11-13T16:52:27Z",
-     "views": 46,
+     "views": 47,
      "likes": 2,
      "comments": 0,
      "format": "other",
      "theme": "",
-     "age_days": 16.0
+     "age_days": 23.0
     },
     {
      "id": "kqzDzmFEGjk",
      "title": "Words of Wisdom on Work | The Elders Council #shorts",
      "privacy": "public",
      "published": "2026-11-16T13:30:14Z",
-     "views": 40,
+     "views": 41,
      "likes": 1,
      "comments": 0,
      "format": "carousel",
      "theme": "work",
-     "age_days": 13.2
+     "age_days": 20.2
     },
     {
      "id": "WZjOZNuXGV0",
      "title": "Words of Wisdom on Time | The Elders Council #shorts",
      "privacy": "public",
      "published": "2026-11-24T13:30:36Z",
-     "views": 39,
+     "views": 40,
      "likes": 1,
      "comments": 0,
      "format": "carousel",
      "theme": "time",
-     "age_days": 5.2
+     "age_days": 12.2
     },
     {
      "id": "U6BMsv3_5ak",
      "title": "Work advice from people who already retired #shorts",
      "privacy": "public",
      "published": "2026-11-10T23:06:01Z",
-     "views": 32,
+     "views": 40,
      "likes": 1,
      "comments": 0,
      "format": "main",
      "theme": "work",
-     "age_days": 18.8
-    },
-    {
-     "id": "uIu7BZ_Tw40",
-     "title": "Words of Wisdom on Health | The Elders Council #shorts",
-     "privacy": "public",
-     "published": "2026-11-17T13:30:35Z",
-     "views": 31,
-     "likes": 3,
-     "comments": 0,
-     "format": "carousel",
-     "theme": "health",
-     "age_days": 12.2
+     "age_days": 25.8
     }
    ]
   },
   "cribcommittee": {
    "theme_score": {
-    "play": 0.89
+    "play": 0.8
    },
    "formats": {
-    "carousel": {
-     "videos": 16,
-     "median_views": 9.0,
-     "total_views": 165
+    "other": {
+     "videos": 1,
+     "median_views": 1.0,
+     "total_views": 0
     },
     "main": {
      "videos": 8,
      "median_views": 1.0,
      "total_views": 55
+    },
+    "carousel": {
+     "videos": 23,
+     "median_views": 10,
+     "total_views": 444
     }
    },
    "top": [
+    {
+     "id": "bdAukzV7pzo",
+     "title": "What Babies Wish You Knew About Growing Up | The Crib Committee #shorts",
+     "privacy": "public",
+     "published": "2026-12-04T14:30:30Z",
+     "views": 189,
+     "likes": 1,
+     "comments": 0,
+     "format": "carousel",
+     "theme": "growing up",
+     "age_days": 2.1
+    },
     {
      "id": "uLpS8s6YPoo",
      "title": "Why babies say NO to everything #shorts",
@@ -563,19 +592,55 @@
      "comments": 0,
      "format": "main",
      "theme": "choices",
-     "age_days": 14.6
+     "age_days": 21.6
     },
     {
      "id": "ODP6YUA2Q2U",
      "title": "What Babies Wish You Knew About Confidence | The Crib Committee #shorts",
      "privacy": "public",
      "published": "2026-11-26T14:30:16Z",
-     "views": 42,
+     "views": 41,
      "likes": 1,
      "comments": 0,
      "format": "carousel",
      "theme": "confidence",
-     "age_days": 3.1
+     "age_days": 10.1
+    },
+    {
+     "id": "A33jncBTPho",
+     "title": "What Babies Wish You Knew About Kind Words | The Crib Committee #shorts",
+     "privacy": "public",
+     "published": "2026-12-01T14:30:08Z",
+     "views": 35,
+     "likes": 0,
+     "comments": 0,
+     "format": "carousel",
+     "theme": "kind words",
+     "age_days": 5.1
+    },
+    {
+     "id": "1_0ZAM1GHsY",
+     "title": "What Babies Wish You Knew About Slowing Down | The Crib Committee #shorts",
+     "privacy": "public",
+     "published": "2026-11-29T14:30:12Z",
+     "views": 20,
+     "likes": 0,
+     "comments": 0,
+     "format": "carousel",
+     "theme": "slowing down",
+     "age_days": 7.1
+    },
+    {
+     "id": "9SHCvqwlbTw",
+     "title": "What Babies Wish You Knew About Saying Sorry | The Crib Committee #shorts",
+     "privacy": "public",
+     "published": "2026-11-25T14:30:19Z",
+     "views": 17,
+     "likes": 0,
+     "comments": 0,
+     "format": "carousel",
+     "theme": "saying sorry",
+     "age_days": 11.1
     },
     {
      "id": "2fQwMynRNh0",
@@ -587,19 +652,19 @@
      "comments": 0,
      "format": "carousel",
      "theme": "mealtimes",
-     "age_days": 11.1
+     "age_days": 18.1
     },
     {
-     "id": "9SHCvqwlbTw",
-     "title": "What Babies Wish You Knew About Saying Sorry | The Crib Committee #shorts",
+     "id": "V0_EY2rTtJE",
+     "title": "What Babies Wish You Knew About Routines | The Crib Committee #shorts",
      "privacy": "public",
-     "published": "2026-11-25T14:30:19Z",
+     "published": "2026-11-15T14:30:17Z",
      "views": 16,
      "likes": 0,
      "comments": 0,
      "format": "carousel",
-     "theme": "saying sorry",
-     "age_days": 4.1
+     "theme": "routines",
+     "age_days": 21.1
     },
     {
      "id": "NToSRziB5gk",
@@ -611,70 +676,22 @@
      "comments": 0,
      "format": "carousel",
      "theme": "play",
-     "age_days": 16.1
+     "age_days": 23.1
     },
     {
-     "id": "V0_EY2rTtJE",
-     "title": "What Babies Wish You Knew About Routines | The Crib Committee #shorts",
+     "id": "SuE__SkmYvs",
+     "title": "What Babies Wish You Knew About Fears | The Crib Committee #shorts",
      "privacy": "public",
-     "published": "2026-11-15T14:30:17Z",
+     "published": "2026-12-02T14:30:09Z",
      "views": 15,
      "likes": 0,
      "comments": 0,
      "format": "carousel",
-     "theme": "routines",
-     "age_days": 14.1
-    },
-    {
-     "id": "By7zQDDAC9k",
-     "title": "What Babies Wish You Knew About Independence | The Crib Committee #shorts",
-     "privacy": "public",
-     "published": "2026-11-16T14:30:16Z",
-     "views": 12,
-     "likes": 0,
-     "comments": 0,
-     "format": "carousel",
-     "theme": "independence",
-     "age_days": 13.1
-    },
-    {
-     "id": "TycbGRmaoKw",
-     "title": "What Babies Wish You Knew About The Outdoors | The Crib Committee #shorts",
-     "privacy": "public",
-     "published": "2026-11-27T14:30:04Z",
-     "views": 10,
-     "likes": 0,
-     "comments": 0,
-     "format": "carousel",
-     "theme": "the outdoors",
-     "age_days": 2.1
-    },
-    {
-     "id": "uCkyh27gUj8",
-     "title": "What Babies Wish You Knew About Attention | The Crib Committee #shorts",
-     "privacy": "public",
-     "published": "2026-11-13T14:30:01Z",
-     "views": 10,
-     "likes": 0,
-     "comments": 0,
-     "format": "carousel",
-     "theme": "attention",
-     "age_days": 16.1
-    },
-    {
-     "id": "w6NxFK1vtrM",
-     "title": "What Babies Wish You Knew About Comparison | The Crib Committee #shorts",
-     "privacy": "public",
-     "published": "2026-11-21T14:30:07Z",
-     "views": 8,
-     "likes": 1,
-     "comments": 1,
-     "format": "carousel",
-     "theme": "comparison",
-     "age_days": 8.1
+     "theme": "fears",
+     "age_days": 4.1
     }
    ]
   }
  },
- "updated": "2026-11-29T17:13:30+00:00"
+ "updated": "2026-12-06T17:29:18+00:00"
 }

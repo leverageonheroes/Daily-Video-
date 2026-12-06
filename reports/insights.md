@@ -1,4 +1,4 @@
-# What's working (2026-11-29)
+# What's working (2026-12-06)
 
 Views per video type and theme. Videos younger than 2 days are left out. A score of 1.5 means a theme gets 1.5x the usual views for that video type. New carousels / extras pick the best-scoring theme from their next 5 scripts.
 
@@ -6,11 +6,11 @@ Views per video type and theme. Videos younger than 2 days are left out. A score
 
 | type | videos | median views | total views |
 |---|---|---|---|
-| other | 4 | 4 | 17 |
-| main | 5 | 2 | 317 |
+| main | 5 | 2 | 320 |
+| other | 5 | 1 | 17 |
 
 Top videos:
-- 312 views: This octopus mother starves herself for her babies #shorts (main)
+- 315 views: This octopus mother starves herself for her babies #shorts (main)
 - 9 views: Payday lasted 4 seconds 💸 #shorts (other)
 - 7 views: Who keeps eating my yogurt? 🥄 #shorts (other)
 - 3 views: Baby elephant stuck in mud. The herd comes back. #shorts (main)
@@ -20,12 +20,12 @@ Top videos:
 
 | type | videos | median views | total views |
 |---|---|---|---|
-| main | 10 | 2 | 32 |
-| other | 1 | 1 | 0 |
+| main | 10 | 2 | 37 |
+| other | 2 | 1 | 0 |
 
 Top videos:
+- 13 views: Exiled to the freezer ❄️👑 #shorts (main)
 - 13 views: She made a deal with the Duchess 💛 #shorts (main)
-- 8 views: Exiled to the freezer ❄️👑 #shorts (main)
 - 4 views: She was CHOSEN... then put back 😱🥑 #shorts (main)
 - 2 views: What's inside the mystery container? 🫙 #shorts (main)
 - 2 views: His REPLACEMENT just arrived 🥛😳 #shorts (main)
@@ -34,8 +34,8 @@ Top videos:
 
 | type | videos | median views | total views |
 |---|---|---|---|
-| main | 2 | 1 | 1 |
 | other | 7 | 1 | 7 |
+| main | 2 | 1 | 1 |
 
 Top videos:
 - 3 views: Hiccup Bubbles! 🫧 | Drizzle & Pudge (other)
@@ -48,34 +48,35 @@ Top videos:
 
 | type | videos | median views | total views |
 |---|---|---|---|
-| other | 7 | 29 | 327 |
-| main | 9 | 16 | 799 |
-| carousel | 15 | 13 | 351 |
+| other | 9 | 31 | 443 |
+| main | 9 | 16 | 810 |
+| carousel | 22 | 13 | 443 |
 
-Best themes: money (13.39), regret (4.56), work (2.54), health (1.66), friendship (1.06), love (0.98)
-Weakest: health (1.66), friendship (1.06), love (0.98)
+Best themes: money (13.45), regret (4.62), work (2.83), health (1.78), friendship (1.2), love (1.07)
+Weakest: health (1.78), friendship (1.2), love (1.07)
 
 Top videos:
 - 626 views: What 80-year-olds wish they'd done with money #shorts (main)
-- 137 views: Hard Truths About Life At 25 From A 74-Year-Old #shorts (other)
-- 126 views: Words of Wisdom on Regret | The Elders Council #shorts (carousel)
+- 148 views: Hard Truths About Life At 25 From A 74-Year-Old #shorts (other)
+- 128 views: Words of Wisdom on Regret | The Elders Council #shorts (carousel)
+- 97 views: Hard Truths About Forgiveness From A 90-Year-Old #shorts (other)
 - 68 views: Hard Truths About Money From A 81-Year-Old #shorts (other)
-- 61 views: Stop doing these things at 20, say 80-year-olds #shorts (main)
 
 ## cribcommittee
 
 | type | videos | median views | total views |
 |---|---|---|---|
-| carousel | 16 | 9 | 165 |
+| carousel | 23 | 10 | 444 |
+| other | 1 | 1 | 0 |
 | main | 8 | 1 | 55 |
 
-Best themes: play (0.89)
-Weakest: play (0.89)
+Best themes: play (0.8)
+Weakest: play (0.8)
 
 Top videos:
+- 189 views: What Babies Wish You Knew About Growing Up | The Crib Committee #shorts (carousel)
 - 51 views: Why babies say NO to everything #shorts (main)
-- 42 views: What Babies Wish You Knew About Confidence | The Crib Committee #shorts (carousel)
-- 17 views: What Babies Wish You Knew About Mealtimes | The Crib Committee #shorts (carousel)
-- 16 views: What Babies Wish You Knew About Saying Sorry | The Crib Committee #shorts (carousel)
-- 16 views: What Babies Wish You Knew About Play | The Crib Committee #shorts (carousel)
+- 41 views: What Babies Wish You Knew About Confidence | The Crib Committee #shorts (carousel)
+- 35 views: What Babies Wish You Knew About Kind Words | The Crib Committee #shorts (carousel)
+- 20 views: What Babies Wish You Knew About Slowing Down | The Crib Committee #shorts (carousel)
 
