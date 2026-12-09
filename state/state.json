@@ -1478,9 +1478,15 @@
           "attempts": 3
         },
         "OIT-029": {
-          "status": "scripted",
-          "history": [],
-          "attempts": 0
+          "status": "failed",
+          "history": [
+            {
+              "status": "failed",
+              "at": "2026-12-09T21:23:41+00:00",
+              "note": "fal-ai/nano-banana failed: User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+            }
+          ],
+          "attempts": 1
         },
         "OIT-030": {
           "status": "scripted",
@@ -3291,5 +3297,5 @@
       "last_compiled": 8
     }
   },
-  "updated": "2026-12-09T02:40:29+00:00"
+  "updated": "2026-12-09T21:23:41+00:00"
 }
