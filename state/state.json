@@ -1499,9 +1499,15 @@
           "attempts": 3
         },
         "OIT-030": {
-          "status": "scripted",
-          "history": [],
-          "attempts": 0
+          "status": "failed",
+          "history": [
+            {
+              "status": "failed",
+              "at": "2026-12-10T23:09:05+00:00",
+              "note": "fal-ai/flux-2/flash failed: User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+            }
+          ],
+          "attempts": 1
         }
       },
       "last_scripted": "OIT-030",
@@ -3307,5 +3313,5 @@
       "last_compiled": 8
     }
   },
-  "updated": "2026-12-10T06:54:49+00:00"
+  "updated": "2026-12-10T23:09:05+00:00"
 }
