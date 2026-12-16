@@ -163,9 +163,29 @@
             "facebook_reel": "122120854467541373",
             "instagram_reel": "18441163783197886"
           }
+        },
+        "HT-009": {
+          "theme": "health",
+          "rendered": "2026-12-16T17:41:53+00:00",
+          "seconds": 64.5,
+          "preview": "https://github.com/leverageonheroes/Daily-Video-/releases/download/hardtruths-preview/HT-009.mp4",
+          "youtube_id": "V5493Eho_No",
+          "publish_at": "2026-12-16T19:00:00Z",
+          "meta": {
+            "facebook": [
+              "2280429062555647",
+              "1199783879658600"
+            ],
+            "instagram": [
+              "18144561253715968",
+              "18046058024657565"
+            ],
+            "facebook_reel": "122121412425541373",
+            "instagram_reel": "18132542762299424"
+          }
         }
       }
     }
   },
-  "updated": "2026-12-16T02:43:51+00:00"
+  "updated": "2026-12-16T17:47:53+00:00"
 }
