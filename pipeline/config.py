@@ -132,7 +132,11 @@ MUSIC_VOLUME = float(env("MUSIC_VOLUME", "0.12"))
 TARGET_LUFS = env("TARGET_LUFS", "-14")
 
 # --- YouTube ---
-CHANNELS = [c.strip() for c in env("CHANNELS", "flat4b,coldhearts,drizzlepudge,elders,cribcommittee").split(",") if c.strip()]
+# Off since 2026-12-26: the Fridge Hearts YouTube channel is now The Nigerian Playbook, so no timer may post,
+# comment, compile or write scripts for it. This wins over the CHANNELS setting in the workflows.
+OFF = {"coldhearts"}
+CHANNELS = [c.strip() for c in env("CHANNELS", "flat4b,coldhearts,drizzlepudge,elders,cribcommittee").split(",")
+            if c.strip() and c.strip() not in OFF]
 REVIEW_HOURS = float(env("REVIEW_HOURS", "10"))   # upload private, auto-publish after N hours (0 = stay private)
 YT_CATEGORY = {"flat4b": "23", "coldhearts": "24", "drizzlepudge": "1", "elders": "22", "cribcommittee": "22"}  # fallback; channel.json youtube_category wins
 AI_DISCLOSURE = "Made with AI-generated animation."

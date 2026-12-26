@@ -8,7 +8,7 @@ Statuses in order: scripted -> rendered -> uploaded -> published   (or failed)
 import datetime as dt
 import json
 
-from .config import CHANNELS_DIR, MOCK, ROOT
+from .config import CHANNELS_DIR, MOCK, OFF, ROOT
 
 # mock runs keep their own state file, so testing never changes real progress
 STATE = ROOT / "state" / ("state.mock.json" if MOCK else "state.json")
@@ -102,6 +102,8 @@ def counts(s, channel):
 
 
 def buffer_low(s, channel):
+    if channel in OFF:
+        return False      # no new scripts for a channel that is off
     return counts(s, channel)["scripted"] < BUFFER_MIN
 
 
