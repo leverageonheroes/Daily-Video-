@@ -303,9 +303,29 @@
             "facebook_reel": "122125537875541373",
             "instagram_reel": "18131387494927864"
           }
+        },
+        "HT-016": {
+          "theme": "pride",
+          "rendered": "2027-01-02T13:18:56+00:00",
+          "seconds": 65.5,
+          "preview": "https://github.com/leverageonheroes/Daily-Video-/releases/download/hardtruths-preview/HT-016.mp4",
+          "youtube_id": "wDHG90ltmC0",
+          "publish_at": "2027-01-02T19:00:00Z",
+          "meta": {
+            "facebook": [
+              "1059497843894991",
+              "1191525913458549"
+            ],
+            "instagram": [
+              "17960657049292735",
+              "18002681085058765"
+            ],
+            "facebook_reel": "122126028219541373",
+            "instagram_reel": "18126644482953403"
+          }
         }
       }
     }
   },
-  "updated": "2027-01-01T15:04:08+00:00"
+  "updated": "2027-01-02T13:26:05+00:00"
 }
